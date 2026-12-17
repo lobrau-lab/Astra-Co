@@ -1,0 +1,11 @@
+{
+  "name": "Astra Co-pilot HUD",
+  "description": "A proactive, 24/7 life companion that sees and hears through your sensors, providing real-time tactical advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
